@@ -1,12 +1,11 @@
 const express = require('express');
-
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
 
 app.get('/', (req, res) => {
-  res.send('Uttor-AI Bot is running!');
+  res.send('Discord bot is running!');
 });
 
 app.post('/webhook', (req, res) => {
